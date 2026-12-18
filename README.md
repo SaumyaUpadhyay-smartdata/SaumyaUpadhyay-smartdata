@@ -162,7 +162,4 @@ My goal is to combine my software engineering experience with AI/ML knowledge to
 ---
 
 ## 🤝 Let's Connect
-
-I'm interested in connecting with developers, software engineers, and AI enthusiasts to exchange knowledge, explore emerging technologies, and build meaningful projects.
-
 **Areas of Interest:** `Full-Stack Development` · `Backend Engineering` · `Go` · `Python` · `AI/ML` · `Computer Vision` · `Voice AI` · `AI Agents` · `System Design`
